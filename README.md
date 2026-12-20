@@ -23,3 +23,7 @@ Want to test these formulas on editable sample rows or generate custom Excel, SQ
 - **Live Formula & SQL Sandbox:** [LiveFormulaLab](https://liveformulalab.com)
 - **72 Formula, SQL & Regex Guides:** [LiveFormulaLab Formula Library](https://liveformulalab.com/library/)
 - **Interactive Regex Tester:** [Live Regex Tester](https://liveformulalab.com/regex-tester/)
+
+### Featured Tutorials & Guides
+- [5 Essential Excel, SQL & Regex Patterns That Save Hours Every Week (DEV Community)](https://dev.to)
+
