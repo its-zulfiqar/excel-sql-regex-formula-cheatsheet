@@ -25,5 +25,5 @@ Want to test these formulas on editable sample rows or generate custom Excel, SQ
 - **Interactive Regex Tester:** [Live Regex Tester](https://liveformulalab.com/regex-tester/)
 
 ### Featured Tutorials & Guides
-- [5 Essential Excel, SQL & Regex Patterns That Save Hours Every Week (DEV Community)]([https://dev.to](https://dev.to/zulfiqar_llmrush/5-essential-excel-sql-regex-patterns-that-save-hours-every-week-mg7))
+- [5 Essential Excel, SQL & Regex Patterns That Save Hours Every Week (DEV Community)][https://dev.to](https://dev.to/zulfiqar_llmrush/5-essential-excel-sql-regex-patterns-that-save-hours-every-week-mg7)
 
